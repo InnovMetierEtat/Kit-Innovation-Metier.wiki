@@ -1,0 +1,16 @@
+Le Kit de l'innovation Publique est une boîte à outils Web, USB et Physique pour aider les innovateurs publics à identifier, manifester l'intérêt, développer, passer à l'echelle et essaimer leurs initiatives.
+
+# KIT WEB
+Url du site web
+
+# KIT USB
+
+# KIT PHYSIQUE
+
+## THEMATIQUES
+* Juridique (droit de la PI, licences libres, opensource, Creative Commons...)
+* Achat (marchés publics pour l'innovation)
+* Méthodes de créativité (idéation, nudges, hackatons, ...)
+* Documentation (outils, protocoles, ..)
+* Parangonnage (benchmarking, évaluation du potentiel de l'innovation)
+* Forges et clouds (addulact, github, ...)
