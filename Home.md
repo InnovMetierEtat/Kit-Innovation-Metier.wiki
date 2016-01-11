@@ -1,5 +1,7 @@
 Le Kit de l'innovation Publique est une boîte à outils Web, USB et Physique pour aider les innovateurs publics à identifier, manifester l'intérêt, développer, passer à l'echelle et essaimer leurs initiatives.
 
+# KiP
+
 ## Kit Web
 [Url du site web](http://)
 
@@ -18,6 +20,6 @@ Clef USB
 * Communication (pitcher son idée, com graphique, digital - réseaux sociaux, ...)
 * Financement (interne, financement participatif, ...)
 
-Inspiration
-CLibre
-https://www.service-public.fr/
+# Inspiration
+* CLibre http://www.pingbase.net/clibre
+* https://www.service-public.fr/
