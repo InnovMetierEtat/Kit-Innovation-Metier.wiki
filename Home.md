@@ -1,6 +1,8 @@
-Le Kit de l'innovation Publique est une boîte à outils Web, USB et Physique pour aider les innovateurs publics à identifier, manifester l'intérêt, développer, passer à l'echelle et essaimer leurs initiatives.
+Le Kit de l'innovation Publique (KiP) est une boîte à outils Web, USB et Physique pour aider les innovateurs publics à identifier, manifester l'intérêt, développer, passer à l'echelle et essaimer leurs initiatives.
 
-# KiP
+***
+
+# Contenu du KiP
 
 ## Kit Web
 [Url du site web](http://)
