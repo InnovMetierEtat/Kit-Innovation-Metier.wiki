@@ -25,3 +25,12 @@ Clef USB
 # Inspiration
 * CLibre http://www.pingbase.net/clibre
 * https://www.service-public.fr/
+
+# Evénement
+## Atelier Prototypage V1
+Journée en Essonne en avril 2016.
+
+Programme:
+* Matinée
+* Déjeuner
+* AM
