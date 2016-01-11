@@ -17,3 +17,7 @@ Clef USB
 * Forges et clouds (addulact, github, ...)
 * Communication (pitcher son idée, com graphique, digital - réseaux sociaux, ...)
 * Financement (interne, financement participatif, ...)
+
+Inspiration
+CLibre
+https://www.service-public.fr/
