@@ -10,6 +10,7 @@ Le Kit de l'innovation Publique est une boîte à outils Web, USB et Physique po
 
 ### THEMATIQUES
 * Juridique (droit de la PI, licences libres, opensource, Creative Commons...)
+   * PI
 * Achat (marchés publics pour l'innovation)
 * Méthodes de créativité (idéation, nudges, hackatons, ...)
 * Documentation (outils, protocoles, ..)
