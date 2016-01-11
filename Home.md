@@ -4,15 +4,16 @@ Le Kit de l'innovation Publique est une boîte à outils Web, USB et Physique po
 [Url du site web](http://)
 
 ## Kit Usb
-
+Clef USB
 
 ## Kit Physique
 
 ### THEMATIQUES
 * Juridique (droit de la PI, licences libres, opensource, Creative Commons...)
-   * PI
-* Achat (marchés publics pour l'innovation)
-* Méthodes de créativité (idéation, nudges, hackatons, ...)
+* Achat (marchés publics pour l'innovation, partenariat d'innovation)
+* Méthodes de créativité (idéation, nudges, hackatons, codesign...)
 * Documentation (outils, protocoles, ..)
-* Parangonnage (benchmarking, évaluation du potentiel de l'innovation)
+* Parangonnage (benchmarking, évaluation du potentiel de l'innovation, public cible)
 * Forges et clouds (addulact, github, ...)
+* Communication (pitcher son idée, com graphique, digital - réseaux sociaux, ...)
+* Financement (interne, financement participatif, ...)
