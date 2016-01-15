@@ -4,6 +4,16 @@ Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en v
 
 ***
 
+# Thématiques
+* Juridique (droit de la PI, licences libres, opensource, Creative Commons...)
+* Achat (marchés publics pour l'innovation, partenariat d'innovation)
+* Méthodes de créativité (idéation, nudges, hackatons, codesign...)
+* Documentation (outils, protocoles, ..)
+* Parangonnage (benchmarking, évaluation du potentiel de l'innovation, public cible)
+* Forges et clouds (addulact, github, ...)
+* Communication (pitcher son idée, com graphique, digital - réseaux sociaux, ...)
+* Financement (interne, financement participatif, ...)
+
 # Contenu du KiP
 
 ## Kit Web
@@ -13,16 +23,7 @@ Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en v
 Clef USB
 
 ## Kit Physique
-
-### THEMATIQUES
-* Juridique (droit de la PI, licences libres, opensource, Creative Commons...)
-* Achat (marchés publics pour l'innovation, partenariat d'innovation)
-* Méthodes de créativité (idéation, nudges, hackatons, codesign...)
-* Documentation (outils, protocoles, ..)
-* Parangonnage (benchmarking, évaluation du potentiel de l'innovation, public cible)
-* Forges et clouds (addulact, github, ...)
-* Communication (pitcher son idée, com graphique, digital - réseaux sociaux, ...)
-* Financement (interne, financement participatif, ...)
+![KiP](https://raw.githubusercontent.com/InnovMetierEtat/KiP/master/kip.png)
 
 # Inspiration
 * CLibre http://www.pingbase.net/clibre
