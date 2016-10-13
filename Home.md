@@ -14,7 +14,7 @@ Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en v
 * Communication (pitcher son idée, com graphique, digital - réseaux sociaux, ...)
 * Financement (interne, financement participatif, ...)
 
-# Contenu du KiP
+# Contenu : fiches méthodologiques
 - Le parcours de l'innovation métier : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Parcours%20de%20l'innovation%20m%C3%A9tier.png
 
 - La méthode du double diamant : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/double_diamant%202.png
