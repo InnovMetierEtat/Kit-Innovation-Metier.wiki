@@ -26,8 +26,8 @@ Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en v
        * Version odt : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/charte%20participation%20atelier%20d'id%C3%A9ation%20%28odt%29.odt         
 - Règlement de participation à un hackathon :
        * Version pdf : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Exemple%20charte%20de%20participation%20%C3%A0%20un%20hackathon%20%28pdf%29.pdf
-       * Version odt : hhttps://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Exemple%20charte%20de%20participation%20%C3%A0%20un%20hackathon%20%28odt%29.odt         
-
+       * Version odt : hhttps://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Exemple%20charte%20de%20participation%20%C3%A0%20un%20hackathon%20%28odt%29.odt
+      
 ## Kit Web
 [Url du site web](http://)
 
