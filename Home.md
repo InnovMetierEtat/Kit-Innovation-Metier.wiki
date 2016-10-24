@@ -1,10 +1,10 @@
-Suite au barcamp tenu pendant la semaine de l'innovation publique 2015, l'idée de permettre aux agents publics de disposer de ressources pour les accompagner sur le chemin de l'innovation s'est progressivement crystallisée sous la forme d'un Kit de l'Innovation Publique (KiP) .
+Suite au barcamp tenu pendant la semaine de l'innovation publique 2015, l'idée de permettre aux agents publics de disposer de ressources pour les accompagner sur le chemin de l'innovation s'est progressivement crystallisée sous la forme d'un Kit de l'Innovation Métier de l'Etat.
 
 Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en version physique dans un objet à fabriquer soi même dans un tiers lieux (fablab) contiendra dans sa version prototype une dizaine de thématiques essentielles à l'innovation. Ce seront ainsi les aspects juridiques, achat, méthodes de créativité, documentation, parangonnage, partage sur le cloud, communication ou encore financement qui seront synthétisés sous la forme de fiches succintes et graphiques.
 
 ***
 
-# Thématiques
+# Idées de thématiques
 * Juridique (droit de la PI, licences libres, opensource, Creative Commons...)
 * Achat (marchés publics pour l'innovation, partenariat d'innovation)
 * Méthodes de créativité (idéation, nudges, hackatons, codesign...)
@@ -19,14 +19,11 @@ Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en v
 
 - La méthode du double diamant : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/double_diamant%202.png
 
-- Les bons réflexes en cas de collaboration avec des étudiants : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Piktochart%20%C3%A9tudiants%205.png
+- Les bons réflexes en cas de collaboration avec des étudiants : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Piktochart%20%C3%A9tudiants%205.pnng
 
-- La charte de participation à un atelier d'idéation : 
-       * Version pdf : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/charte%20participation%20atelier%20d'id%C3%A9ation%20%28pdf%29.pdf
-       * Version odt : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/charte%20participation%20atelier%20d'id%C3%A9ation%20%28odt%29.odt         
-- Règlement de participation à un hackathon :
-       * Version pdf : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Exemple%20charte%20de%20participation%20%C3%A0%20un%20hackathon%20%28pdf%29.pdf
-       * Version odt : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Exemple%20charte%20de%20participation%20%C3%A0%20un%20hackathon%20%28odt%29.odt
+- Exemple de séquence comportant des exemples de ressources : 
+       * https://github.com/InnovMetierEtat/Atelier-Ideation-GeolocOptinAdhoc
+       * https://github.com/InnovMetierEtat/HackGend
       
 ## Kit Web
 [Url du site web](http://)
