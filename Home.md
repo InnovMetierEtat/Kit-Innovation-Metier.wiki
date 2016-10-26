@@ -26,8 +26,10 @@ Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en v
        * https://github.com/InnovMetierEtat/HackGend
 
 - Exemple de charte/règlement à titre d'illustration (une rédaction spécifique est toujours nécessaire pour chaque projet): 
-      * https://github.com/InnovMetierEtat/Atelier-Ideation-GeolocOptinAdhoc/blob/master/docs/charteparticipation.pdf
-      * https://github.com/InnovMetierEtat/HackGend/blob/master/ChartedeparticipationhackathonDGGNv2.pdf
+      * https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Exemple%20charte%20de%20participation%20%C3%A0%20un%20hackathon%20(odt).odt
+      * https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Exemple%20charte%20de%20participation%20%C3%A0%20un%20hackathon%20(odt).pdf
+      * https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/charte%20participation%20atelier%20d'id%C3%A9ation%20(odt).odt
+      * https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/charte%20participation%20atelier%20d'id%C3%A9ation%20(odt).pdf
 
 ## Kit Web
 [Url du site web](http://)
