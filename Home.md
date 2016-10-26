@@ -21,10 +21,14 @@ Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en v
 
 - Les bons réflexes en cas de collaboration avec des étudiants : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Piktochart%20%C3%A9tudiants%205.pnng
 
-- Exemple de séquence comportant des exemples de ressources : 
+- Exemple de séquence: 
        * https://github.com/InnovMetierEtat/Atelier-Ideation-GeolocOptinAdhoc
        * https://github.com/InnovMetierEtat/HackGend
-      
+
+- Exemple de charte/règlement à titre d'illustration (une rédaction spécifique est toujours nécessaire pour chaque projet): 
+      * https://github.com/InnovMetierEtat/Atelier-Ideation-GeolocOptinAdhoc/blob/master/docs/charteparticipation.pdf
+      * https://github.com/InnovMetierEtat/HackGend/blob/master/ChartedeparticipationhackathonDGGNv2.pdf
+
 ## Kit Web
 [Url du site web](http://)
 
