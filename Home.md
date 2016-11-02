@@ -19,7 +19,9 @@ Ce kit, diffusé sous licence libre, à la fois sur le web, sur clef USB et en v
 
 - La méthode du double diamant : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/double_diamant%202.png
 
-- Les bons réflexes en cas de collaboration avec des étudiants : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Piktochart%20%C3%A9tudiants%205.pnng
+- Les bons réflexes en cas de collaboration avec des étudiants : 
+       * Image : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Piktochart%20%C3%A9tudiants%205.pnng
+       * Odt : https://github.com/InnovMetierEtat/Kit-Innovation-Metier/blob/master/Coope_admin_publiques_etudiants_vdef.odt
 
 - Exemple de séquence: 
        * https://github.com/InnovMetierEtat/Atelier-Ideation-GeolocOptinAdhoc
