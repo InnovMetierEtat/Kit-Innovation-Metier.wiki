@@ -4,7 +4,7 @@ Ce kit, diffusé sous licence libre à la fois sur le web, sur clef USB et en ve
 
 ***
 
-# Idées de thématiques
+# Idées de thématiques sympas
 * Juridique (droit de la PI, licences libres, opensource, Creative Commons...)
 * Achat (marchés publics pour l'innovation, partenariat d'innovation)
 * Méthodes de créativité (idéation, nudges, hackatons, codesign...)
